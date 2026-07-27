@@ -308,13 +308,18 @@ import { DatePickerComponent } from '../../components/date-picker/date-picker.co
     .event-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(16, 24, 40, 0.09); }
     .card-image { aspect-ratio: 16/10; background-size: cover; background-position: center; position: relative; background-color: #d7e3de; background-image: linear-gradient(135deg, #d7e3de 0%, #b9cdc5 100%); }
     .event-type-badge { position: absolute; left: 0.75rem; top: 0.75rem; border-radius: 999px; padding: 0.3rem 0.65rem; font-size: 0.74rem; font-weight: 700; color: #fff; background: rgba(0,0,0,0.45); }
+
+
     .event-type-badge.birthday { background: linear-gradient(135deg, #4f46e5, #3730a3); }
-    .event-type-badge.puberty { background: linear-gradient(135deg, #6366f1, #4338ca); }
+    .event-type-badge.puberty { background: linear-gradient(135deg,  #f59e0b, #b45309); }
     .event-type-badge.wedding { background: linear-gradient(135deg, #db2777, #831843); }
-    .event-type-badge.anniversary { background: linear-gradient(135deg, #db2777, #9d174d); }
+    .event-type-badge.anniversary { background: linear-gradient(135deg, #f9a8d4, #f472b6); }
     .event-type-badge.obituary { background: linear-gradient(135deg, #475569, #1f2937); }
-    .event-type-badge.remembrance { background: linear-gradient(135deg, #5b577a, #3d3554); }
+    .event-type-badge.remembrance { background: linear-gradient(135deg, #94a3b8, #64748b); }
     .event-type-badge.other { background: linear-gradient(135deg, #0891b2, #155e75); }
+
+
+
     .status-badge { position: absolute; right: 0.75rem; top: 0.75rem; border-radius: 999px; padding: 0.25rem 0.55rem; font-size: 0.68rem; font-weight: 700; background: rgba(0,0,0,0.55); color: #fff; text-transform: uppercase; }
     .card-content { padding: 0.95rem; }
     .card-content h3 { margin: 0; font-size: 1.03rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
